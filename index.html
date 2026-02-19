@@ -1,12 +1,168 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My GitHub Pages Site</title>
+    <title>アルハイゼン紹介サイト</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Yu Gothic", sans-serif;
+            background-color: #0f1f16;
+            color: #ffffff;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0f3d2e, #1f7a4c);
+            padding: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #7CFF9B;
+            font-size: 40px;
+        }
+
+        h2 {
+            color: #4dff88;
+            border-left: 6px solid #4dff88;
+            padding-left: 10px;
+            margin-top: 40px;
+        }
+
+        section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .character-image {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .character-image img {
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #4dff88;
+        }
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #173d2a;
+            padding: 15px;
+            border-radius: 10px;
+            flex: 1 1 200px;
+            box-shadow: 0 0 10px #2ecc71;
+        }
+
+        footer {
+            background-color: #0f3d2e;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+    </style>
 </head>
 <body>
-    <h1>原神</h1>
-    <p>アルハイゼン「寒いのか？俺は大丈夫だが。」</p>
+
+<header>
+    <h1>アルハイゼン - 草元素の賢者</h1>
+</header>
+
+<section>
+    <h2>プロフィール</h2>
+    <p>
+        アルハイゼンは、スメール教令院の書記官であり、冷静沈着かつ合理主義な人物。
+        草元素（デンドロ）を扱う片手剣キャラクターで、高い元素熟知を活かした反応ダメージが特徴。
+    </p>
+
+    <div class="character-image">
+        <!-- 公式画像URL例（実際に使用する場合は公式素材を確認） -->
+        <img src="https://upload-os-bbs.hoyolab.com/upload/2023/01/16/0000000000000000000.png" alt="アルハイゼン立ち絵">
+    </div>
+</section>
+
+<section>
+    <h2>近しい関係にあるキャラクター</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>カーヴェ</h3>
+            <p>同居人であり建築家。思想の違いから衝突も多いが、深い信頼関係がある。</p>
+        </div>
+        <div class="card">
+            <h3>セノ</h3>
+            <p>マハマトラの大将。教令院の関係者として連携することがある。</p>
+        </div>
+        <div class="card">
+            <h3>ティナリ</h3>
+            <p>スメールのレンジャー。理知的な性格で、アルハイゼンとも価値観が近い。</p>
+        </div>
+        <div class="card">
+            <h3>ニィロウ</h3>
+            <p>芸術を愛する舞踊家。思想は異なるが、スメールを支える仲間。</p>
+        </div>
+        <div class="card">
+            <h3>ナヒーダ</h3>
+            <p>草神。アルハイゼンは彼女の知恵と理想に協力する重要人物。</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>相性の良いキャラクター・編成</h2>
+
+    <h3>① 超開花編成</h3>
+    <ul>
+        <li>アルハイゼン（草）</li>
+        <li>行秋 or 夜蘭（水）</li>
+        <li>雷電将軍 or 久岐忍（雷）</li>
+        <li>鍾離（シールド）</li>
+    </ul>
+    <p>
+        草＋水で開花反応を起こし、雷で超開花を発動。
+        元素熟知を伸ばすことで高ダメージを安定して出せる。
+        アルハイゼンのスキル回転と非常に噛み合う。
+    </p>
+
+    <h3>② 激化編成</h3>
+    <ul>
+        <li>アルハイゼン（草）</li>
+        <li>フィッシュル（雷）</li>
+        <li>八重神子（雷）</li>
+        <li>ナヒーダ（草サポート）</li>
+    </ul>
+    <p>
+        草＋雷で激化反応を連発。
+        アルハイゼンは草付着頻度が高く、激化の恩恵を最大限受けられる。
+        ナヒーダの熟知バフとの相性が非常に良い。
+    </p>
+
+    <h3>③ 開花特化編成</h3>
+    <ul>
+        <li>アルハイゼン</li>
+        <li>ニィロウ</li>
+        <li>ナヒーダ</li>
+        <li>心海</li>
+    </ul>
+    <p>
+        ニィロウの特殊開花を活かした高火力編成。
+        範囲ダメージに優れ、複数敵に強い。
+    </p>
+
+</section>
+
+<footer>
+    <p>© HoYoverse / 原神 非公式ファンサイト</p>
+</footer>
+
 </body>
 </html>
